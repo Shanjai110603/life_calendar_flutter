@@ -1,0 +1,89 @@
+{
+    "US": {
+        "life_expectancy": 77,
+        "week_start": "SUNDAY",
+        "date_format": "MM/DD/YYYY",
+        "retirement_age": 65,
+        "milestones": [
+            {
+                "age": 16,
+                "label": "Driving License"
+            },
+            {
+                "age": 18,
+                "label": "Adult"
+            },
+            {
+                "age": 21,
+                "label": "Legal Drinking"
+            }
+        ],
+        "holidays": [
+            "01-01",
+            "07-04",
+            "11-11",
+            "12-25"
+        ],
+        "theme": "MINIMAL"
+    },
+    "IN": {
+        "life_expectancy": 70,
+        "week_start": "SUNDAY",
+        "date_format": "DD/MM/YYYY",
+        "retirement_age": 60,
+        "milestones": [
+            {
+                "age": 18,
+                "label": "Adult / Voting"
+            }
+        ],
+        "holidays": [
+            "01-26",
+            "08-15",
+            "10-02"
+        ],
+        "theme": "VIBRANT"
+    },
+    "GB": {
+        "life_expectancy": 81,
+        "week_start": "MONDAY",
+        "date_format": "DD/MM/YYYY",
+        "retirement_age": 66,
+        "milestones": [
+            {
+                "age": 18,
+                "label": "Adult"
+            }
+        ],
+        "holidays": [
+            "12-25",
+            "12-26"
+        ],
+        "theme": "CLASSIC"
+    },
+    "JP": {
+        "life_expectancy": 84,
+        "week_start": "MONDAY",
+        "date_format": "YYYY/MM/DD",
+        "retirement_age": 65,
+        "milestones": [
+            {
+                "age": 20,
+                "label": "Coming of Age"
+            }
+        ],
+        "holidays": [
+            "01-01"
+        ],
+        "theme": "MINIMAL"
+    },
+    "DEFAULT": {
+        "life_expectancy": 73,
+        "week_start": "MONDAY",
+        "date_format": "DD/MM/YYYY",
+        "retirement_age": 65,
+        "milestones": [],
+        "holidays": [],
+        "theme": "MINIMAL"
+    }
+}
